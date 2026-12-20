@@ -27,8 +27,8 @@
     ./home.packages.nix
   ];
 
-  home.username = "dex00";
-  home.homeDirectory = "/home/dex00";
+  home.username = "dex";
+  home.homeDirectory = "/home/dex";
   home.stateVersion = "26.11";
 
   programs.home-manager.enable = true;

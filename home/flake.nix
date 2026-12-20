@@ -1,5 +1,5 @@
 {
-  description = "Standalone Home Manager 26.11 configuration for dex00";
+  description = "Standalone Home Manager 26.11 configuration for dex";
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
@@ -24,11 +24,11 @@
     {
       formatter.${system} = pkgs.nixfmt;
 
-      homeConfigurations."dex00" = home-manager.lib.homeManagerConfiguration {
+      homeConfigurations."dex" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
         modules = [
           nix-flatpak.homeManagerModules.nix-flatpak
-          ./dex00.nix
+          ./dex.nix
         ];
       };
     };
