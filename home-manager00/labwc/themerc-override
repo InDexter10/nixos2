@@ -1,0 +1,5 @@
+border.width: 2
+window.active.border.color: #4a9aa6
+window.inactive.border.color: #000000 0
+osd.window-switcher.preview.border.color: #f03a1e
+osd.window-switcher.preview.border.width: 2
